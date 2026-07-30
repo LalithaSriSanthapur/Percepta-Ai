@@ -186,6 +186,6 @@ This project is developed for educational and hackathon purposes.
 
 ### ⭐ If you like this project, consider giving it a star!
 
-Made with ❤️ using AI & Computer Vision
+Made with ❤️ using AI & Computer Vision.
 
 </div>
